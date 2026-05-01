@@ -1,3 +1,5 @@
+print('Loaded DAG config module')
+
 class Config:
     ACCOUNTING_BOOKS = {
         'primary': 0,

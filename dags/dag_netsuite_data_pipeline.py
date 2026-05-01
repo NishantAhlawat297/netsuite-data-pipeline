@@ -12,6 +12,8 @@ from custom_operators import (
     S3ToPostgresTransferOperator
 )
 
+print('Loaded NetSuite data pipeline DAG module')
+
 def dummy_callable(action):
     return (
         f'{datetime.now()}: {action} '
